@@ -20,7 +20,7 @@
   },
   "private": true,
   "dependencies": {
-    "next": "15.1.2",
+    "next": "15.1.12",
     "next-plausible": "3.12.4",
     "react": "19.0.0",
     "react-dom": "19.0.0",
